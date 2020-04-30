@@ -10,7 +10,7 @@ Jamf manifests solve three problems with managing Configuration Profiles in Jamf
 
 1. After locating a Jamf manifest (you'll find several community-provided manifests [here](https://github.com/Jamf-Custom-Profile-Schemas/)), copy the entire contents of the manifest to your clipboard.  
 
-    ![](images/copy-manifest.png)
+    ![](images/copy-manifest2.png)
   
 2. Log in to Jamf Pro and choose Computers > Configuration Profiles and click the New button to create a configuration profile. Name the profile in the General payload and assign a site, category and distribution method as needed. Set the profile to install at Computer Level.
 

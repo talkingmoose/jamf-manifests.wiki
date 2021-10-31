@@ -16,26 +16,24 @@ Jamf manifests solve three problems with managing Configuration Profiles in Jamf
 
     ![](images/general-payload.png)
 
-3. Scroll down the list of payloads to Application & Custom Settings. Click the Configure button.
+3. Scroll down the list of payloads to Application & Custom Settings.
 
-4. Choose the Configure Settings radio button.  
+4. Click External Applications.  
   Set Source to "Custom Schema"  
   Provide the Preference Domain (the manifest may provide this information for you)
 
-    ![](images/application-custom-settings.png)
+    ![](images/application-custom-settings2.png)
   
-5. Under the Application Properties section, paste the copied manifest under the Schema tab.
+5. Click Add Schema and paste the copied manifest under the Schema tab. Click outside the Custom Schema field before you Save.
 
-    ![](images/pasted-manifest.png)
+    ![](images/pasted-manifest2.png)
   
-6. Click the Properties tab to view the available manageable settings.
+6. Configure each setting as needed. Click the Add/Remove Properties button to disable unwanted settings.
 
-    ![](images/manageable-settings.png)
-  
-7. Configured each setting as needed. Click the Add/Remove Keys button to disable unwanted settings.
+    ![](images/configure-settings.png)
 
-8. Click the *</>* button in the upper right corner of the list to view the resulting plist file.
+7. Click the *Plist preview* button in the upper right corner of the list to view the resulting plist file.
 
-    ![](images/plist.png)
+    ![](images/plist2.png)
 
-9. Scope and click Save to deploy the configuration profile.
+8. Scope and click Save to deploy the configuration profile.
